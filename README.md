@@ -1,6 +1,6 @@
 # UL-prep-notes
 ______________________________________________________
-- Machine vision
+## Machine vision
 - L1 : Digital Images & Filtering
     - 1. Digital Images
     - 2. Convolution
@@ -38,7 +38,7 @@ ______________________________________________________
     - 1. Bag of Features Representation
     - 2. Classification & Image Retrieval
 ______________________________________________________
-- Text Analytics
+## Text Analytics
 - L1 : Regular Expressions, Words & Normalization
     - 1. Regular Expression Basics
     - 2. Regex Operators
@@ -76,7 +76,9 @@ ______________________________________________________
     - 4. Averaging Across Classes
     - 5. Best Practice
 ______________________________________________________
-- Intro to ML
+## Intro to ML
 ______________________________________________________
-- Evolutionary Algorithm
+## Evolutionary Algorithm
 ______________________________________________________
+## AI for Games
+______________________________
