@@ -34,7 +34,7 @@ ______________________________________________________
     - 3. Eigenfaces
     - 4. LDA (Linear Discriminant Analysis) 
     - 5. Fisherfaces
--- L6 : Bag of Features
+- - L6 : Bag of Features
     - 1. Bag of Features Representation
     - 2. Classification & Image Retrieval
 ______________________________________________________
