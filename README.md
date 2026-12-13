@@ -1,7 +1,7 @@
 # UL-prep-notes
 ______________________________________________________
 - Machine vision
--- L1 : Digital Images & Filtering
+- L1 : Digital Images & Filtering
     - 1. Digital Images
     - 2. Convolution
     - 3. Sampling, Aliasing & Interpolation
@@ -9,32 +9,32 @@ ______________________________________________________
     - 5. Binary Images & Morphology
     - 6. Fourier Series & DFT
     - 7. 2D DFT 
--- L2 : Edges, Corners & Segmentation
+- L2 : Edges, Corners & Segmentation
     - 1. Edge Detection
     - 2. Canny Edge Detector & Hough Transform
     - 3. Corner Detection
     - 4. Region-based Segmentation
     - 5. Clustering-based Segmentation 
--- L3 : Keypoint, Scale Space & Descriptors
+- L3 : Keypoint, Scale Space & Descriptors
     - 1. Keypoints & Feature Detection
     - 2. Scale Spaces
     - 3. Keypoint Descriptors & Matching
     - 4. SIFT (Scale Invariant Feature Transform) 
     - 5. Scale Space & Image Pyramids
--- L4 : Object Detection & Classification
+- L4 : Object Detection & Classification
     - 1. Object Detection
     - 2. Machine Learning for Image Recognition
     - 3. Classifiers 
     - 4. Template Matching
     - 5. Viola-Jones Face Detector
     - 6. HOG (Histogram of Oriented Gradients) 
--- L5 : Facial Recognition
+- L5 : Facial Recognition
     - 1. Facial Recognition
     - 2. PCA (Principal Component Analysis) 
     - 3. Eigenfaces
     - 4. LDA (Linear Discriminant Analysis) 
     - 5. Fisherfaces
-- - L6 : Bag of Features
+- L6 : Bag of Features
     - 1. Bag of Features Representation
     - 2. Classification & Image Retrieval
 ______________________________________________________
